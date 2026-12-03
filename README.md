@@ -2,7 +2,7 @@
 
 An interactive e-commerce web application for ordering fresh organic groceries with local delivery. Built with a focus on clean UI, responsive layout, and dynamic client-side shopping cart logic.
 
-🔗 **Live Demo:** [View Deployed Website](https://pasha-dav.github.io/your-repo-name/) *(замени на свою рабочую ссылку на деплой)*
+🔗 **Live Demo:** https://pasha-dav.github.io/oxi-Foodshop/
 
 ---
 
